@@ -28,9 +28,14 @@
     ## Criando maquina no Docker ##
     docker run --name postgres-schedule -e POSTGRES_USER=admin -e POSTGRES_PASSWORD=senha123 -e POSTGRES_DB=scheduledb -p 5432:5432 -d postgres:latest
 
-
+## Versões e tecnologias ##
+    .NET SDK: 9.0 (ou superior) O projeto utiliza o TargetFramework net9.0.
+    Node.js: 22.x (Recomendado) ou superior.
+    Vue.js: 3.5.21
+    Vite: 7.1.5
+    
 ## Critérios para rodar a aplicação ##
-
+   
     Iniciar o banco de dados na Docker
         Iniciado pela CLI.
     Inicar backend C#
